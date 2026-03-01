@@ -1,0 +1,9 @@
+{
+  "id": "4b91d0ee-1955-46a1-a8e6-189b98349cae",
+  "name": "Generos",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

@@ -1,0 +1,9 @@
+{
+  "id": "ee21b159-78ad-49c0-be60-95f68b760ec1",
+  "name": "Videojuegos",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}
